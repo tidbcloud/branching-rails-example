@@ -69,8 +69,8 @@ GEM
     addressable (2.8.5)
       public_suffix (>= 2.0.2, < 6.0)
     bindex (0.8.1)
-    bootsnap (1.16.0)
-      msgpack (~> 1.2)
+    bootsnap (1.27.1)
+      msgpack (~> 1.5)
     builder (3.2.4)
     capybara (3.39.2)
       addressable
@@ -115,7 +115,7 @@ GEM
     method_source (1.0.0)
     mini_mime (1.1.5)
     minitest (5.19.0)
-    msgpack (1.7.2)
+    msgpack (1.8.8)
     mysql2 (0.5.5)
     net-imap (0.3.7)
       date
